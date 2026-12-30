@@ -1,21 +1,59 @@
-# Welcome!
+# Jiangang Ding (丁健刚)
 
-I am a Ph.D. candidate at Chang'an University, conducting research on situational awareness in nearshore environments. My supervisor is Professor [**Li Wei**](https://js.chd.edu.cn/sjkxyrgzn/lw103/list.htm). My work focuses on multimodal fusion, multi-object tracking, and vision-language large models. Currently, I am deeply involved in AI Agent projects for specific scenarios as part of my doctoral research. In addition, I have conducted research on traditional computer vision (CV), edge computing, and C++ front-end development (QT) and have independently developed a complete set of front-end and back-end algorithms for industrial production (Digital Radiography imaging), which generated millions in value. If you're interested in my work, feel free to email me.
+**Associate Professor**<br>
+School of Data Science and Artificial Intelligence, Chang'an University · Xi'an, China
 
+[Faculty page](https://js.chd.edu.cn/sjkxyrgzn/djg1/list.htm) · [Google Scholar](https://scholar.google.com/citations?user=GeQZSbUAAAAJ&hl=zh-CN) · [DBLP](https://dblp.org/pid/326/1841.html) · [CSDN](https://blog.csdn.net/qq_42308217?type=blog) · [djg@chd.edu.cn](mailto:djg@chd.edu.cn)
+
+My research focuses on **vision–language models (VLMs)**, **multi-object tracking (MOT)**, and **multimodal representation learning**. I study how to track vessels in coastal waters when they pass behind one another or become hard to see at night. I combine visible and thermal video for tracking and use language to guide image translation and fusion.
 
 # 🔥 News
-- *2025.04*: &nbsp;🎉🎉 New Journal Paper on **A pipeline for enabling Nearshore Infrared Video Super-resolution to learn more high-frequency foreground information** Accepted by **Neural Networks** (中科院二区, IF=6.3, 通讯作者).
-- *2024.12*: &nbsp;🎉🎉 New Journal Paper on **Modal-Invariant Progressive Representation for Multimodal Image Registration** Accepted by **Information Fusion** (中科院一区, Top, IF=18.6, 第一作者).
-- *2024.12*: &nbsp;🎉🎉 New Conference Paper on **Cross-Modality Fusion Mamba for All-in-One Extreme Weather-Degraded Image Restoration** Accepted by **IEEE International Conference on Acoustics, Speech and Signal Processing 2025** (CCF-B, EI, 第一作者).
-- *2024.12*: &nbsp;🎉🎉 New Journal Paper on **LG-Diff: Learning to Follow Local Class-Regional Guidance for Nearshore Image Cross-modality High-Quality Translation** Accepted by **Information Fusion** (中科院一区, Top, IF=18.6, 第一作者).
-- *2024.10*: &nbsp;🎉🎉 New Journal Paper on **SeaTrack: Rethinking Observation-Centric SORT for Robust Nearshore Multiple Object Tracking** Accepted by **Pattern Recognition** (中科院一区, Top, IF=8.0, 第一作者).
-- *2024.10*: &nbsp;🎉🎉 New Conference Paper on **Learning to Follow Frequency View Guidance for Dental CT Images Deblurring** Accepted by **IEEE International Conference on Bioinformatics and Biomedicine 2024** (CCF-B, EI, 第一作者).
-- *2024.10*: &nbsp;🎉🎉 New Journal Paper on **Crack instance segmentation using splittable transformer and position coordinates** Accepted by **Automation in Construction** (中科院一区, Top, IF=10.3, 通讯作者).
-- *2024.09*: &nbsp;🎉🎉 New Journal Paper on **Nearshore optical video object detector based on temporal branch and spatial feature enhancement** Accepted by **Engineering Applications of Artificial Intelligence** (中科院一区, IF=8.0, 通讯作者).
-- *2024.03*: &nbsp;🎉🎉 New Journal Paper on **Novel Pipeline Integrating Cross-Modality and Motion Model for Nearshore Multi-Object Tracking in Optical Video Surveillance** Accepted by **IEEE Transactions on Intelligent Transportation Systems** (中科院一区, Top, IF=8.5, 第一作者).
-- *2023.03*: &nbsp;🎉🎉 New Journal Paper on **A coarse aggregate gradation detection method based on 3D point cloud** Accepted by **Construction and Building Materials** (中科院一区, Top, IF=7.6, 通讯作者).
-- *2023.02*: &nbsp;🎉🎉 New Journal Paper on **Foreign Bodies Detector Based on DETR for High-Resolution X-Ray Images of Textiles** Accepted by **IEEE Transactions on Instrumentation and Measurement** (中科院二区, Top, IF=5.6, 第一作者).
-- *2023.01*: &nbsp;🎉🎉 New Journal Paper on **Sw-YoloX: An anchor-free detector based transformer for sea surface object detection** Accepted by **Expert Systems With Applications** (中科院一区, Top, IF=8.6, 第一作者).
+
+- **2026.12** · **AAAI 2027** · **Oral presentation** · *Corresponding author*<br>
+  [S²AFusion: Semantic–Spatial Anchoring for Infrared–Visible Image Fusion](https://dsai.chd.edu.cn/info/1115/1551.htm)
+- **2026.07** · I joined the School of Data Science and Artificial Intelligence at Chang'an University as an **Associate Professor**.
+- **2026.02** · **CVPR 2026** · Accepted · *First author*<br>
+  [SynthRGB-T: Language-Vision Guided Image Translation for Diversity Synthesis](https://dsai.chd.edu.cn/info/1048/1272.htm)
+- **2026.02** · **Knowledge-Based Systems** · Published online · *Second author*<br>
+  [Enabling Nearshore Cross-Modal Video Object Detector to Learn More Accurate Spatial and Temporal Information](https://doi.org/10.1016/j.knosys.2026.115426)
+- **2026.01** · **Advanced Engineering Informatics** · Published online · *Corresponding author*<br>
+  [Depth-Guided Cross-Modal Fusion and Diffusion-Based Enhancement for Robust Pavement Defect Segmentation](https://doi.org/10.1016/j.aei.2026.104339)
+- **2025.12** · **IEEE Transactions on Automation Science and Engineering** · Published online · *Second author*<br>
+  [Round-the-Clock All-in-One Automatic Defect Perception: Frequency-Driven Fusion for Generalized Pavements](https://doi.org/10.1109/TASE.2025.3649079)
+- **2025.09** · **IEEE Transactions on Geoscience and Remote Sensing** · Published online · *Corresponding author*<br>
+  [A Text-Guided Graph Neural Network for Predicting Long-Range Trajectories of Sea-Surface Objects](https://doi.org/10.1109/TGRS.2025.3613964)
+- **2025.08** · **Computer-Aided Civil and Infrastructure Engineering** · Published online · *Corresponding author*<br>
+  [Novel Architecture Based on Dual-View Fusion for Underground Hidden Distresses Detection](https://doi.org/10.1111/mice.70053)
+- **2025.04** · **Neural Networks** · Accepted · *Corresponding author*<br>
+  [A Pipeline for Enabling Nearshore Infrared Video Super-Resolution to Learn More High-Frequency Foreground Information](https://doi.org/10.1016/j.neunet.2025.107547)
+
+<details>
+<summary><strong>Earlier news (2023–2024)</strong></summary>
+
+- **2024.12** · **Information Fusion** · Accepted · *First author*<br>
+  [Modal-Invariant Progressive Representation for Multimodal Image Registration](https://doi.org/10.1016/j.inffus.2024.102903)
+- **2024.12** · **ICASSP 2025** · Accepted · *First author*<br>
+  [Cross-Modality Fusion Mamba for All-in-One Extreme Weather-Degraded Image Restoration](https://doi.org/10.1109/ICASSP49660.2025.10888078)
+- **2024.12** · **Information Fusion** · Accepted · *First author*<br>
+  [LG-Diff: Learning to Follow Local Class-Regional Guidance for Nearshore Image Cross-Modality High-Quality Translation](https://doi.org/10.1016/j.inffus.2024.102870)
+- **2024.10** · **Pattern Recognition** · Accepted · *First author*<br>
+  [SeaTrack: Rethinking Observation-Centric SORT for Robust Nearshore Multiple Object Tracking](https://doi.org/10.1016/j.patcog.2024.111091)
+- **2024.10** · **BIBM 2024** · Accepted · *First author*<br>
+  [Learning to Follow Frequency View Guidance for Dental CT Images Deblurring](https://doi.org/10.1109/BIBM62325.2024.10821803)
+- **2024.10** · **Automation in Construction** · Accepted · *Corresponding author*<br>
+  [Crack Instance Segmentation Using Splittable Transformer and Position Coordinates](https://doi.org/10.1016/j.autcon.2024.105838)
+- **2024.09** · **Engineering Applications of Artificial Intelligence** · Accepted · *Corresponding author*<br>
+  [Nearshore Optical Video Object Detector Based on Temporal Branch and Spatial Feature Enhancement](https://doi.org/10.1016/j.engappai.2024.109387)
+- **2024.03** · **IEEE Transactions on Intelligent Transportation Systems** · Accepted · *First author*<br>
+  [Novel Pipeline Integrating Cross-Modality and Motion Model for Nearshore Multi-Object Tracking in Optical Video Surveillance](https://doi.org/10.1109/TITS.2024.3373370)
+- **2023.03** · **Construction and Building Materials** · Accepted · *Corresponding author*<br>
+  [A Coarse Aggregate Gradation Detection Method Based on 3D Point Cloud](https://doi.org/10.1016/j.conbuildmat.2023.131111)
+- **2023.02** · **IEEE Transactions on Instrumentation and Measurement** · Accepted · *First author*<br>
+  [Foreign Bodies Detector Based on DETR for High-Resolution X-Ray Images of Textiles](https://doi.org/10.1109/TIM.2023.3246510)
+- **2023.01** · **Expert Systems with Applications** · Accepted · *First author*<br>
+  [Sw-YoloX: An Anchor-Free Detector Based Transformer for Sea Surface Object Detection](https://doi.org/10.1016/j.eswa.2023.119560)
+
+</details>
 
 # 📝 Publications 
 🎓 *Low-level tasks*
@@ -64,24 +102,36 @@ I am a Ph.D. candidate at Chang'an University, conducting research on situationa
 </div>
 
 # 🎖 Honors and Awards
-- *2024.10*: First-Class Scholarship for Ph.D. Students (Top 10%)
-- *2024.10*: National Scholarship for Ph.D. Students (**Top 1%**)
-- *2023.10*: Excellent Ph.D. Student (Top 10%)
-- *2022.10*: First-Class Scholarship for Master's Students (Top 10%)
-- *2021.10*: Excellent Master's Student (Top 10%)
-- *2021.10*: First-Class Scholarship for Master's Students (Top 10%)
-- *2021.05*: First Prize in the Provincial "Challenge Cup" Competition (Ranked 2nd)
 
-# 💻 Projects
-- *2024.01 - 2026.01*, Fundamental Research Funds for the Central Universities (中央高校优博专项), **主持**
-- *2023.12 - 2023.12*, Scientific Innovation Practice Project of Postgraduates of Chang'an University, **主持**
-- *2020.09 - 2023.12*, National Natural Science Foundation, 参与, 核心人员
-- *2023.06 - 2024.12*, National Key R&D Program, 参与, 核心人员
+- **2026** · Second Prize, Mao Yisheng Transportation Science and Technology Award
+- **2025** · First Prize, Shaanxi Transportation Science and Technology Award
+- **Two-time recipient** of the National Scholarship for Doctoral Students
+- **2021, 2023, 2024 and 2025** · Outstanding Graduate Student honors, Chang'an University
+- **2021, 2022 and 2024** · First-Class Graduate Scholarships, Chang'an University
+- **2021** · First Prize, Shaanxi Provincial Challenge Cup
 
-# 💬 Part-time Academic Job
-Member of the China Society of Image and Graphics, Member of the Chinese Association for Artificial Intelligence, IEEE Student Member, [CSDN Blog Expert ](https://blog.csdn.net/qq_42308217?type=blog) (1 million views, **30,000** followers). Long-term reviewer for top journals and conferences in the field of Computer Science.
+# 💻 Research Projects
 
-# 📖 Educations
-- *September 2016 - June 2020*: Bachelor's in Measurement and Control Technology and Instruments, Chang'an University, Xi'an, China
-- *September 2020 - June 2022*: Master's in Information and Communication Engineering, Chang'an University, Xi'an, China, Supervised by Professor Wei Li
-- *September 2022 - June 2026* (now): Ph.D. in Traffic Information and Engineering, Chang'an University, Xi'an, China, Supervised by Professor Wei Li
+- **2024–2026** · Principal investigator, Fundamental Research Funds for the Central Universities. My project focused on tracking vessels in nearshore surveillance video.
+- **2023** · Principal investigator, Graduate Research and Innovation Project, Chang'an University
+- **2023–2024** · Core team member, National Key R&D Program of China
+- **2020–2023** · Core team member, National Natural Science Foundation of China project
+
+# 💬 Academic Service
+
+I serve as a reviewer for **CVPR**, **ICLR**, **AAAI**, and the following IEEE journals.
+
+- IEEE Transactions on Image Processing (TIP)
+- IEEE Transactions on Neural Networks and Learning Systems (TNNLS)
+- IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)
+- IEEE Transactions on Intelligent Transportation Systems (T-ITS)
+
+I am a member of the China Society of Image and Graphics and the Chinese Association for Artificial Intelligence.
+
+# 📖 Education
+
+I completed my undergraduate and graduate studies at Chang'an University, where [Prof. Wei Li](https://js.chd.edu.cn/sjkxyrgzn/lw103/list.htm) supervised my graduate research.
+
+- **2022–2026** · Ph.D. in Traffic Information and Engineering
+- **2020–2022** · Graduate studies in Information and Communication Engineering
+- **2016–2020** · Bachelor's degree in Measurement and Control Technology and Instruments
