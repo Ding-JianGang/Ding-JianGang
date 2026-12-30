@@ -3,9 +3,9 @@
 **Associate Professor**<br>
 School of Data Science and Artificial Intelligence, Chang'an University · Xi'an, China
 
-[Faculty page](https://js.chd.edu.cn/sjkxyrgzn/djg1/list.htm) · [Google Scholar](https://scholar.google.com/citations?user=GeQZSbUAAAAJ&hl=zh-CN) · [DBLP](https://dblp.org/pid/326/1841.html) · [djg@chd.edu.cn](mailto:djg@chd.edu.cn)
+[Google Scholar](https://scholar.google.com/citations?user=GeQZSbUAAAAJ&hl=zh-CN) · [DBLP](https://dblp.org/pid/326/1841.html) · [djg@chd.edu.cn](mailto:djg@chd.edu.cn)
 
-My research focuses on **vision–language models (VLMs)**, **multi-object tracking (MOT)**, and **multimodal representation learning**. I study how to track vessels in coastal waters when they pass behind one another or become hard to see at night. I combine visible and thermal video for tracking and use language to guide image translation and fusion.
+My research focuses on **vision–language models (VLMs)**, **multi-object tracking (MOT)**, and **multimodal representation learning**.
 
 # 🔥 News
 
