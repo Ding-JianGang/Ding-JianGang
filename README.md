@@ -11,25 +11,25 @@ My research focuses on **vision–language models (VLMs)**, **multi-object track
 
 ### 2026
 
-- *2026.12* · 🎉🎉 **[S²AFusion: Semantic–Spatial Anchoring for Infrared–Visible Image Fusion](https://dsai.chd.edu.cn/info/1115/1551.htm)** was selected for an **oral presentation at AAAI 2027** (corresponding author).
+- *2026.12* · 🎉🎉 **S²AFusion: Semantic–Spatial Anchoring for Infrared–Visible Image Fusion** was selected for an **oral presentation at AAAI 2027** (corresponding author).
 - *2026.07* · I joined the School of Data Science and Artificial Intelligence at Chang'an University as an **Associate Professor**.
 - *2026.06* · I earned my **Ph.D.** from Chang'an University. I was named an Outstanding Graduate, and my dissertation received an award from the School of Information Engineering.
 - *2026.06* · Our team received **Second Prize** in the Mao Yisheng Transportation Science and Technology Awards.
-- *2026.02* · 🎉🎉 **[SynthRGB-T: Language-Vision Guided Image Translation for Diversity Synthesis](https://dsai.chd.edu.cn/info/1048/1272.htm)** was accepted at **CVPR 2026** (first author).
-- *2026.02* · 🎉🎉 **[Enabling Nearshore Cross-Modal Video Object Detector to Learn More Accurate Spatial and Temporal Information](https://doi.org/10.1016/j.knosys.2026.115426)** was published online in **Knowledge-Based Systems** (second author).
-- *2026.01* · 🎉🎉 **[Depth-Guided Cross-Modal Fusion and Diffusion-Based Enhancement for Robust Pavement Defect Segmentation](https://doi.org/10.1016/j.aei.2026.104339)** was published online in **Advanced Engineering Informatics** (corresponding author).
+- *2026.02* · 🎉🎉 **SynthRGB-T: Language-Vision Guided Image Translation for Diversity Synthesis** was accepted at **CVPR 2026** (first author).
+- *2026.02* · 🎉🎉 **Enabling Nearshore Cross-Modal Video Object Detector to Learn More Accurate Spatial and Temporal Information** was published online in **Knowledge-Based Systems** (second author).
+- *2026.01* · 🎉🎉 **Depth-Guided Cross-Modal Fusion and Diffusion-Based Enhancement for Robust Pavement Defect Segmentation** was published online in **Advanced Engineering Informatics** (corresponding author).
 - *2026.01* · I completed my research project on tracking vessels in nearshore surveillance video, funded by the Fundamental Research Funds for the Central Universities.
 
 ### 2025
 
-- *2025.12* · 🎉🎉 **[Round-the-Clock All-in-One Automatic Defect Perception: Frequency-Driven Fusion for Generalized Pavements](https://doi.org/10.1109/TASE.2025.3649079)** was published online in **IEEE Transactions on Automation Science and Engineering** (second author).
+- *2025.12* · 🎉🎉 **Round-the-Clock All-in-One Automatic Defect Perception: Frequency-Driven Fusion for Generalized Pavements** was published online in **IEEE Transactions on Automation Science and Engineering** (second author).
 - *2025.12* · Our team received **First Prize** in the Shaanxi Transportation Science and Technology Awards.
 - *2025.12* · Our team won **First Prize** in the inaugural Blue Wing Cup for innovative AI applications in transportation.
 - *2025.11* · I was named an **Outstanding Graduate Student** at Chang'an University. Our team also won a national third prize in the China Graduate Smart City Technology and Creative Design Competition.
 - *2025.10* · I received the **National Scholarship for Doctoral Students** for the second time.
 - *2025.10* · Our team won national third prizes in the Huawei Cup China Graduate AI Innovation Competition and the Intelligent Transportation Innovation Competition.
-- *2025.09* · 🎉🎉 **[A Text-Guided Graph Neural Network for Predicting Long-Range Trajectories of Sea-Surface Objects](https://doi.org/10.1109/TGRS.2025.3613964)** was published online in **IEEE Transactions on Geoscience and Remote Sensing** (corresponding author).
-- *2025.08* · 🎉🎉 **[Novel Architecture Based on Dual-View Fusion for Underground Hidden Distresses Detection](https://doi.org/10.1111/mice.70053)** was published online in **Computer-Aided Civil and Infrastructure Engineering** (corresponding author).
+- *2025.09* · 🎉🎉 **A Text-Guided Graph Neural Network for Predicting Long-Range Trajectories of Sea-Surface Objects** was published online in **IEEE Transactions on Geoscience and Remote Sensing** (corresponding author).
+- *2025.08* · 🎉🎉 **Novel Architecture Based on Dual-View Fusion for Underground Hidden Distresses Detection** was published online in **Computer-Aided Civil and Infrastructure Engineering** (corresponding author).
 - *2025.04* · 🎉🎉 **A pipeline for enabling Nearshore Infrared Video Super-resolution to learn more high-frequency foreground information** was accepted by **Neural Networks** (corresponding author · CAS Zone 2 · IF 6.3).
 
 ### 2024
@@ -59,7 +59,7 @@ My research focuses on **vision–language models (VLMs)**, **multi-object track
 ### 2016–2022
 
 - *2022.10* · I received a **First-Class Master's Scholarship** (top 10%).
-- *2022.09* · I began my **doctoral research** at Chang'an University under the supervision of [Prof. Wei Li](https://js.chd.edu.cn/sjkxyrgzn/lw103/list.htm).
+- *2022.09* · I began my **doctoral research** at Chang'an University under the supervision of Prof. Wei Li.
 - *2021.11* · I was named an **Outstanding Graduate Student** at Chang'an University.
 - *2021.10* · I received a **First-Class Master's Scholarship** (top 10%).
 - *2021.05* · Our team won **First Prize** in the Shaanxi provincial Challenge Cup.
